@@ -34,6 +34,8 @@
     <img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://bahriannovotny.wixstudio.com/meinewebsite">
     <img src="https://img.shields.io/badge/Website-Wix-0C0C0C?style=for-the-badge&logo=wix&logoColor=white" alt="Website" /></a>
+  <a href="https://buymeacoffee.com/bahrian">
+    <img src="https://img.shields.io/badge/Buy_me_a-Coffee-212373?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy me a coffee" /></a>
   <img src="https://komarev.com/ghpvc/?username=ProfessorEngineergit&style=for-the-badge&color=5FD0A8&label=PROFILE+VIEWS" alt="views" />
 </p>
 

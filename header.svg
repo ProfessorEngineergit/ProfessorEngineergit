@@ -166,7 +166,7 @@
     <text x="70" y="120" font-size="20" fill="#5fd0a8" letter-spacing="6">&gt; whoami</text>
     <text x="70" y="178" font-size="58" font-weight="700" fill="url(#nameGrad)" letter-spacing="2"
           font-family="'Trebuchet MS','Segoe UI','Helvetica Neue',sans-serif">BAHRIAN NOVOTNY</text>
-    <text x="72" y="214" font-size="19" fill="#8aa0c8" letter-spacing="3">16 · Frankfurt am Main · high-school engineer</text>
+    <text x="72" y="214" font-size="19" fill="#8aa0c8" letter-spacing="3">Frankfurt am Main · open source software</text>
     <text x="72" y="250" font-size="17" fill="#c7d4ee" letter-spacing="2">science<tspan fill="#54618a">  /  </tspan>technology<tspan fill="#54618a">  /  </tspan>the next big thing</text>
     <!-- blinking terminal cursor -->
     <rect x="494" y="237" width="10" height="17" fill="#5fd0a8">

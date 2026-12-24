@@ -41,7 +41,9 @@
 
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"> About me
 
-I'm **Bahrian Novotny**, a high-school student in Frankfurt am Main, Germany. I build web applications, hardware interfaces and space-themed visual experiments, and share selected work on [YouTube](https://youtube.com/channel/UClMP3sHebXLuIyhBbBVXiKw).
+I'm **Bahrian Novotny** from Frankfurt am Main, Germany. I build free and open source software, like [Tentako](https://tentako.org) (a GitHub app for Android) or [Bezier](https://bezier-cad.xyz) (a CAD app for your computer).
+
+I also build web apps, hardware interfaces and space-themed visual experiments, and share selected work on [YouTube](https://youtube.com/channel/UClMP3sHebXLuIyhBbBVXiKw).
 
 My repositories include prototypes, learning exercises, planning documents and applications with published releases. Check each README for its current scope and setup. Project READMEs distinguish AI contributions to code from help with documentation, using recorded attribution where available.
 
